@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Special Moments</title>
+
+    <!-- TAILWIND CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body class="bg-pink-50 pt-28">
+    <!-- ================= NAVBAR ================= -->
+    <header
+      class="fixed top-0 left-0 w-full bg-white/70 backdrop-blur-md shadow-md z-50"
+    >
+      <nav
+        class="max-w-5xl mx-auto px-4 py-4 flex justify-between items-center"
+      >
+        <!-- Logo -->
+        <h1 class="text-2xl font-bold text-pink-600">
+          <a href="home.html" class="hover">Our Memories</a>
+        </h1>
+
+        <!-- Hamburger -->
+        <button id="menu-btn" class="block md:hidden focus:outline-none">
+          <svg
+            class="w-7 h-7 text-pink-600"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+        </button>
+
+        <!-- Desktop Links -->
+        <div class="hidden md:flex gap-8 text-pink-700 font-medium">
+          <a href="gallery.html">Gallery</a>
+          <a href="timeline.html">Timeline</a>
+          <a href="videos.html">Videos</a>
+          <a href="story.html">Story</a>
+          <a href="moments.html">Moments</a>
+        </div>
+      </nav>
+
+      <!-- Mobile Menu -->
+      <div
+        id="mobile-menu"
+        class="absolute left-0 w-full bg-white shadow-md flex flex-col items-center gap-6 py-6 text-pink-700 font-medium transform -translate-y-full opacity-0 pointer-events-none transition-all duration-300 ease-in-out"
+      >
+        <a href="gallery.html">Gallery</a>
+        <a href="timeline.html">Timeline</a>
+        <a href="videos.html">Videos</a>
+        <a href="story.html">Story</a>
+        <a href="moments.html">Moments</a>
+      </div>
+    </header>
+
+    <div class="nav-spacer"></div>
+
+    <!-- ================= CONTENT ================= -->
+    <h1 class="text-center text-3xl font-bold mt-6 mb-4 text-pink-700">
+      Special Moments
+    </h1>
+
+    <ul class="moments-list text-center mb-6">
+      <li>When we laughed so hard we cried.</li>
+      <li>When you held my hand for the first time.</li>
+      <li>When we stayed up talking until sunrise.</li>
+    </ul>
+
+    <section id="moments" class="mx-auto max-w-4xl px-4">
+      <!-- Section header -->
+      <div class="text-center mb-6">
+        <div class="text-sm uppercase tracking-widest text-pink-600"></div>
+        <div class="text-2xl font-semibold text-gray-800">
+          “Remember when…?”
+        </div>
+        <p class="text-gray-600 mt-2">
+          Not big events — just the little snapshots that still make our hearts
+          do that soft falling thing.
+        </p>
+      </div>
+
+      <!-- ================= TAILWIND MOMENTS GRID ================= -->
+      <div
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-3 mb-4"
+      >
+        <!-- Moment Card -->
+        <article
+          class="rounded-2xl p-3 bg-[rgba(255,247,242,0.9)] border border-[rgba(255,255,255,0.9)] shadow-xl flex flex-col gap-1"
+        >
+          <div
+            class="w-7 h-7 rounded-xl flex items-center justify-center text-lg bg-[rgba(243,139,160,0.12)]"
+          >
+            🌧️
+          </div>
+          <div class="text-sm font-semibold">The rain walk</div>
+          <span
+            class="text-[0.7rem] px-2 py-[2px] rounded-full bg-[rgba(159,185,163,0.13)] text-[rgba(30,27,47,0.7)] self-start"
+            >Spontaneous</span
+          >
+          <div class="text-[0.82rem] text-[rgba(30,27,47,0.8)]">
+            We had one umbrella and zero logic, but we decided to walk anyway.
+            We got soaked — and somehow, it still felt perfect.
+          </div>
+        </article>
+
+        <!-- Moment Card -->
+        <article
+          class="rounded-2xl p-3 bg-[rgba(255,247,242,0.9)] border border-[rgba(255,255,255,0.9)] shadow-xl flex flex-col gap-1"
+        >
+          <div
+            class="w-7 h-7 rounded-xl flex items-center justify-center text-lg bg-[rgba(243,139,160,0.12)]"
+          >
+            🍕
+          </div>
+          <div class="text-sm font-semibold">Pizza on the floor</div>
+          <span
+            class="text-[0.7rem] px-2 py-[2px] rounded-full bg-[rgba(159,185,163,0.13)] text-[rgba(30,27,47,0.7)] self-start"
+            >Cozy</span
+          >
+          <div class="text-[0.82rem] text-[rgba(30,27,47,0.8)]">
+            No table, no problem. Just blankets, pizza, and the feeling we
+            didn’t need anything else.
+          </div>
+        </article>
+
+        <!-- Moment Card -->
+        <article
+          class="rounded-2xl p-3 bg-[rgba(255,247,242,0.9)] border border-[rgba(255,255,255,0.9)] shadow-xl flex flex-col gap-1"
+        >
+          <div
+            class="w-7 h-7 rounded-xl flex items-center justify-center text-lg bg-[rgba(243,139,160,0.12)]"
+          >
+            🚉
+          </div>
+          <div class="text-sm font-semibold">Almost missing the train</div>
+          <span
+            class="text-[0.7rem] px-2 py-[2px] rounded-full bg-[rgba(159,185,163,0.13)] text-[rgba(30,27,47,0.7)] self-start"
+            >Chaotic</span
+          >
+          <div class="text-[0.82rem] text-[rgba(30,27,47,0.8)]">
+            We ran, laughed, tripped over our bags — and made it just in time.
+          </div>
+        </article>
+
+        <!-- Moment Card -->
+        <article
+          class="rounded-2xl p-3 bg-[rgba(255,247,242,0.9)] border border-[rgba(255,255,255,0.9)] shadow-xl flex flex-col gap-1"
+        >
+          <div
+            class="w-7 h-7 rounded-xl flex items-center justify-center text-lg bg-[rgba(243,139,160,0.12)]"
+          >
+            🌙
+          </div>
+          <div class="text-sm font-semibold">That late-night talk</div>
+          <span
+            class="text-[0.7rem] px-2 py-[2px] rounded-full bg-[rgba(159,185,163,0.13)] text-[rgba(30,27,47,0.7)] self-start"
+            >Soft</span
+          >
+          <div class="text-[0.82rem] text-[rgba(30,27,47,0.8)]">
+            Honest, quiet, soft — one of the safest conversations ever.
+          </div>
+        </article>
+
+        <!-- Moment Card -->
+        <article
+          class="rounded-2xl p-3 bg-[rgba(255,247,242,0.9)] border border-[rgba(255,255,255,0.9)] shadow-xl flex flex-col gap-1"
+        >
+          <div
+            class="w-7 h-7 rounded-xl flex items-center justify-center text-lg bg-[rgba(243,139,160,0.12)]"
+          >
+            🎧
+          </div>
+          <div class="text-sm font-semibold">Shared headphones</div>
+          <span
+            class="text-[0.7rem] px-2 py-[2px] rounded-full bg-[rgba(159,185,163,0.13)] text-[rgba(30,27,47,0.7)] self-start"
+            >Tiny</span
+          >
+          <div class="text-[0.82rem] text-[rgba(30,27,47,0.8)]">
+            One playlist, two people, one little world.
+          </div>
+        </article>
+
+        <!-- Moment Card -->
+        <article
+          class="rounded-2xl p-3 bg-[rgba(255,247,242,0.9)] border border-[rgba(255,255,255,0.9)] shadow-xl flex flex-col gap-1"
+        >
+          <div
+            class="w-7 h-7 rounded-xl flex items-center justify-center text-lg bg-[rgba(243,139,160,0.12)]"
+          >
+            🕯️
+          </div>
+          <div class="text-sm font-semibold">Lights-out dinner</div>
+          <span
+            class="text-[0.7rem] px-2 py-[2px] rounded-full bg-[rgba(159,185,163,0.13)] text-[rgba(30,27,47,0.7)] self-start"
+            >Unexpected</span
+          >
+          <div class="text-[0.82rem] text-[rgba(30,27,47,0.8)]">
+            Candles, quiet, and a night that felt like a movie.
+          </div>
+        </article>
+      </div>
+
+      <!-- Remember when -->
+      <div
+        class="mt-2 pt-3 border-t border-dashed border-[rgba(30,27,47,0.12)] text-[0.8rem]"
+      >
+        <div class="flex items-center justify-between gap-2 mb-2">
+          <div class="font-medium text-[rgba(30,27,47,0.85)]">
+            Remember when…
+          </div>
+          <div class="text-[0.75rem] text-[rgba(30,27,47,0.6)]">
+            We said we'd keep these safe?
+          </div>
+        </div>
+
+        <div class="text-[0.8rem] text-[rgba(30,27,47,0.8)]">
+          This is our promise to never lose the small things — your laugh, your
+          softness, your hand finding mine.
+        </div>
+      </div>
+
+      <!-- Closing card -->
+      <div
+        class="mt-4 p-3 rounded-2xl bg-[linear-gradient(135deg,rgba(243,139,160,0.2),rgba(159,185,163,0.28))] text-[rgba(30,27,47,0.96)] text-[0.9rem] flex flex-col sm:flex-row justify-between gap-3"
+      >
+        <div>
+          No matter how many memories we add here, one thing stays true:
+          <strong>you are my favorite part of every one of them.</strong>
+        </div>
+        <div class="text-2xl">❤</div>
+      </div>
+
+      <div class="text-center mt-6">
+        <button
+          onclick="window.scrollTo({top:0, behavior:'smooth'});"
+          class="px-4 py-2 bg-white border rounded-xl shadow hover:scale-105 transition"
+        >
+          ⬆ Back to the top
+        </button>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-pink-100 text-pink-700 text-center py-6 mt-20">
+      <p class="text-lg font-semibold">Made with ❤️ for us</p>
+      <p class="text-sm opacity-70">
+        Every memory here is ours to keep forever.
+      </p>
+
+      <div class="mt-4 flex justify-center gap-6 text-pink-600">
+        <a href="gallery.html">Gallery</a>
+        <a href="timeline.html">Timeline</a>
+        <a href="videos.html">Videos</a>
+        <a href="story.html">Story</a>
+        <a href="moments.html">Moments</a>
+      </div>
+
+      <p class="mt-4 text-xs opacity-50">© 2025 Our Memory Lane</p>
+    </footer>
+  </body>
+</html>

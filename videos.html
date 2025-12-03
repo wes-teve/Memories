@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Videos</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="pt-28 bg-pink-50">
+
+<!-- ========================= NAVBAR ========================= -->
+<header class="fixed top-0 left-0 w-full bg-white/70 backdrop-blur-md shadow-md z-50">
+  <nav class="max-w-5xl mx-auto px-4 py-4 flex justify-between items-center">
+
+    <!-- Logo -->
+<h1 class="text-2xl font-bold text-pink-600">
+  <a href="home.html" class="hover">Our Memories</a>
+</h1>
+
+
+    <!-- Hamburger -->
+    <button id="menu-btn" class="block md:hidden focus:outline-none">
+      <svg class="w-7 h-7 text-pink-600" fill="none" stroke="currentColor" stroke-width="2"
+        viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round"
+          d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+
+    <!-- Desktop Links -->
+    <div class="hidden md:flex gap-8 text-pink-700 font-medium">
+      <a href="gallery.html">Gallery</a>
+      <a href="timeline.html">Timeline</a>
+      <a href="videos.html" class="text-pink-600 font-semibold">Videos</a>
+      <a href="story.html">Story</a>
+      <a href="moments.html">Moments</a>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu"
+    class="absolute left-0 w-full bg-white shadow-md flex flex-col items-center gap-6 py-6 text-pink-700 font-medium
+      transform -translate-y-full opacity-0 pointer-events-none transition-all duration-300 ease-in-out">
+    <a href="gallery.html">Gallery</a>
+    <a href="timeline.html">Timeline</a>
+    <a href="videos.html">Videos</a>
+    <a href="story.html">Story</a>
+    <a href="moments.html">Moments</a>
+  </div>
+</header>
+
+<!-- ========================= PAGE TITLE ========================= -->
+<h1 class="text-center text-4xl font-bold italic text-pink-700 mt-6">Videos</h1>
+
+<!-- ========================= VIDEO SECTION ========================= -->
+<section id="videos" class="max-w-5xl mx-auto px-6 mt-14">
+
+  <div class="text-center mb-12">
+    <p class="text-pink-500 font-semibold"></p>
+    <h2 class="text-3xl font-bold">Our laughter in motion</h2>
+    <p class="text-gray-600 mt-2">Click any clip to watch it in a cozy pop-up theater.</p>
+  </div>
+
+  <!-- Video Grid -->
+  <div id="video-grid"
+    class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+    <!-- VIDEO CARD TEMPLATE -->
+    <div class="relative group cursor-pointer video-card"
+      data-src="sample1.mp4"
+      data-caption="The kitchen dance battle no one asked for, but everyone needed.">
+      <img class="rounded-xl shadow-md w-full h-56 object-cover"
+        src="https://images.pexels.com/photos/3951628/pexels-photo-3951628.jpeg?auto=compress&cs=tinysrgb&w=800" />
+      <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100
+                  transition flex flex-col justify-between p-4 rounded-xl">
+        <span class="text-white text-xs bg-black/50 px-2 py-1 rounded">0:45</span>
+        <div class="flex justify-between items-center">
+          <div class="text-white font-medium">Kitchen dance battle</div>
+          <div class="bg-white text-black px-3 py-1 rounded-full text-sm">▶</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="relative group cursor-pointer video-card"
+      data-src="sample2.mp4"
+      data-caption="That trip vlog where we almost missed the train.">
+      <img class="rounded-xl shadow-md w-full h-56 object-cover"
+        src="https://images.pexels.com/photos/1680140/pexels-photo-1680140.jpeg?auto=compress&cs=tinysrgb&w=800" />
+      <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition p-4 rounded-xl flex flex-col justify-between">
+        <span class="text-white text-xs bg-black/50 px-2 py-1 rounded">2:03</span>
+        <div class="flex justify-between items-center">
+          <div class="text-white font-medium">Train chaos vlog</div>
+          <div class="bg-white text-black px-3 py-1 rounded-full text-sm">▶</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="relative group cursor-pointer video-card"
+      data-src="sample3.mp4"
+      data-caption="Our picnic outtakes, featuring flying food and unstoppable giggles.">
+      <img class="rounded-xl shadow-md w-full h-56 object-cover"
+        src="https://images.pexels.com/photos/1477166/pexels-photo-1477166.jpeg?auto=compress&cs=tinysrgb&w=800" />
+      <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition p-4 rounded-xl flex flex-col justify-between">
+        <span class="text-white text-xs bg-black/50 px-2 py-1 rounded">1:15</span>
+        <div class="flex justify-between items-center">
+          <div class="text-white font-medium">Picnic bloopers</div>
+          <div class="bg-white text-black px-3 py-1 rounded-full text-sm">▶</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="relative group cursor-pointer video-card"
+      data-src="sample4.mp4"
+      data-caption="The night drive where the playlist did all the talking.">
+      <img class="rounded-xl shadow-md w-full h-56 object-cover"
+        src="https://images.pexels.com/photos/104836/pexels-photo-104836.jpeg?auto=compress&cs=tinysrgb&w=800" />
+      <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition p-4 rounded-xl flex flex-col justify-between">
+        <span class="text-white text-xs bg-black/50 px-2 py-1 rounded">3:08</span>
+        <div class="flex justify-between items-center">
+          <div class="text-white font-medium">Night drive</div>
+          <div class="bg-white text-black px-3 py-1 rounded-full text-sm">▶</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="relative group cursor-pointer video-card"
+      data-src="sample5.mp4"
+      data-caption="Our first holiday together, in all its chaotic glory.">
+      <img class="rounded-xl shadow-md w-full h-56 object-cover"
+        src="https://images.pexels.com/photos/6271937/pexels-photo-6271937.jpeg?auto=compress&cs=tinysrgb&w=800" />
+      <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition p-4 rounded-xl flex flex-col justify-between">
+        <span class="text-white text-xs bg-black/50 px-2 py-1 rounded">1:52</span>
+        <div class="flex justify-between items-center">
+          <div class="text-white font-medium">Holiday highlights</div>
+          <div class="bg-white text-black px-3 py-1 rounded-full text-sm">▶</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="relative group cursor-pointer video-card"
+      data-src="sample6.mp4"
+      data-caption="The moment we realized we laugh at exactly the same ridiculous things.">
+      <img class="rounded-xl shadow-md w-full h-56 object-cover"
+        src="https://images.pexels.com/photos/3775530/pexels-photo-3775530.jpeg?auto=compress&cs=tinysrgb&w=800" />
+      <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition p-4 rounded-xl flex flex-col justify-between">
+        <span class="text-white text-xs bg-black/50 px-2 py-1 rounded">0:37</span>
+        <div class="flex justify-between items-center">
+          <div class="text-white font-medium">Laughing fits</div>
+          <div class="bg-white text-black px-3 py-1 rounded-full text-sm">▶</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="text-center mt-10">
+    <button onclick="window.scrollTo({top:0, behavior:'smooth'})"
+      class="bg-pink-600 text-white px-6 py-2 rounded-full shadow hover:bg-pink-700 transition">
+      Back to the top ↑
+    </button>
+  </div>
+
+</section>
+
+<!-- ========================= LIGHTBOX ========================= -->
+<div id="video-lightbox"
+  class="fixed inset-0 bg-black/70 hidden items-center justify-center z-[9999] p-4">
+
+  <div class="bg-white rounded-xl p-4 max-w-2xl w-full shadow-xl relative">
+    <button id="video-lightbox-close"
+      class="absolute top-3 right-3 text-gray-600 hover:text-black text-xl">✕</button>
+
+    <video id="lightbox-video" class="w-full rounded-xl mb-3" controls></video>
+    <p id="video-lightbox-caption" class="text-gray-700 text-center"></p>
+  </div>
+
+</div>
+
+<!-- ========================= FOOTER ========================= -->
+<footer class="bg-pink-100 text-pink-700 text-center py-6 mt-20">
+  <p class="text-lg font-semibold">Made with ❤️ for us</p>
+  <p class="text-sm opacity-70">Every memory here is ours to keep forever.</p>
+
+  <div class="mt-4 flex justify-center gap-6 text-pink-600">
+    <a href="gallery.html">Gallery</a>
+    <a href="timeline.html">Timeline</a>
+    <a href="videos.html">Videos</a>
+    <a href="story.html">Story</a>
+    <a href="moments.html">Moments</a>
+  </div>
+
+  <p class="mt-4 text-xs opacity-50">© 2025 Our Memory Lane</p>
+</footer>
+
+<!-- ========================= SCRIPTS ========================= -->
+<script>
+const btn = document.getElementById("menu-btn");
+const menu = document.getElementById("mobile-menu");
+const cards = document.querySelectorAll('.video-card');
+const lightbox = document.getElementById("video-lightbox");
+const lightboxVideo = document.getElementById("lightbox-video");
+const lightboxCaption = document.getElementById("video-lightbox-caption");
+const closeBtn = document.getElementById("video-lightbox-close");
+
+/* NAV MENU */
+btn.addEventListener("click", () => {
+  const open = menu.classList.contains("opacity-100");
+
+  if (open) {
+    menu.classList.remove("opacity-100", "translate-y-0");
+    menu.classList.add("opacity-0", "-translate-y-full", "pointer-events-none");
+  } else {
+    menu.classList.add("opacity-100", "translate-y-0");
+    menu.classList.remove("opacity-0", "-translate-y-full", "pointer-events-none");
+  }
+});
+
+/* LIGHTBOX VIDEO OPEN */
+cards.forEach(card => {
+  card.addEventListener("click", () => {
+    const src = card.dataset.src;
+    const caption = card.dataset.caption;
+
+    lightboxVideo.src = src;
+    lightboxCaption.textContent = caption;
+    lightbox.classList.remove("hidden");
+    lightbox.classList.add("flex");
+  });
+});
+
+/* LIGHTBOX CLOSE */
+closeBtn.addEventListener("click", () => {
+  lightbox.classList.add("hidden");
+  lightbox.classList.remove("flex");
+  lightboxVideo.pause();
+  lightboxVideo.src = "";
+});
+</script>
+
+</body>
+</html>

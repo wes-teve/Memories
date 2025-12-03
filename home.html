@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memory Lane — Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body
+    class="bg-gradient-to-br from-pink-100 via-pink-50 to-green-100 min-h-screen text-gray-900"
+  >
+    <header
+      class="fixed top-0 left-0 w-full bg-white/70 backdrop-blur-md shadow-md z-50"
+    >
+      <nav class="bg-white/80 shadow-md fixed top-0 left-0 w-full z-50">
+        <div
+          class="max-w-5xl mx-auto px-4 py-4 flex justify-between items-center"
+        >
+          <!-- Logo -->
+         <!-- Logo -->
+<h1 class="text-2xl font-bold text-pink-600">
+  <a href="home.html" class="hover">Our Memories</a>
+</h1>
+
+
+          <!-- Hamburger -->
+          <button id="menu-btn" class="block md:hidden focus:outline-none">
+            <svg
+              class="w-7 h-7 text-pink-600"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+
+          <!-- Desktop Links -->
+          <div class="hidden md:flex gap-8 text-pink-700 font-medium">
+            <a href="gallery.html">Gallery</a>
+            <a href="timeline.html">Timeline</a>
+            <a href="videos.html">Videos</a>
+            <a href="story.html">Story</a>
+            <a href="moments.html">Moments</a>
+          </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div
+          id="mobile-menu"
+          class="absolute left-0 top-full w-full bg-white shadow-md flex flex-col items-center gap-6 py-6 text-pink-700 font-medium transform translate-y-[-100%] opacity-0 pointer-events-none transition-all duration-300 ease-in-out"
+        >
+          <a href="gallery.html">Gallery</a>
+          <a href="timeline.html">Timeline</a>
+          <a href="videos.html">Videos</a>
+          <a href="story.html">Story</a>
+          <a href="moments.html">Moments</a>
+        </div>
+      </nav>
+    </header>
+    <div class="max-w-6xl mx-auto px-6 py-10 pt-26">
+      <!-- Carousel Header -->
+      <div
+        class="relative w-full overflow-hidden rounded-2xl mb-8 h-[60vh] sm:h-[70vh] lg:h-[60vh]"
+      >
+        <div
+          id="carousel"
+          class="flex transition-transform duration-700 ease-in-out h-full"
+        >
+          <div
+            class="w-full flex-shrink-0 flex items-center justify-center h-full"
+          >
+            <img
+              src="img/couple1.jpg"
+              class="max-h-full max-w-full object-contain"
+              alt="Couple Image 1"
+            />
+          </div>
+          <div
+            class="w-full flex-shrink-0 flex items-center justify-center h-full"
+          >
+            <img
+              src="img/couple2.jpg"
+              class="max-h-full max-w-full object-contain"
+              alt="Couple Image 1"
+            />
+          </div>
+          <div
+            class="w-full flex-shrink-0 flex items-center justify-center h-full"
+          >
+            <img
+              src="img/couple3.jpg"
+              class="max-h-full max-w-full object-contain"
+              alt="Couple Image 1"
+            />
+          </div>
+          <div
+            class="w-full flex-shrink-0 flex items-center justify-center h-full"
+          >
+            <img
+              src="img/couple4.jpg"
+              class="max-h-full max-w-full object-contain"
+              alt="Couple Image 1"
+            />
+          </div>
+          <div
+            class="w-full flex-shrink-0 flex items-center justify-center h-full"
+          >
+            <img
+              src="img/couple5.jpg"
+              class="max-h-full max-w-full object-contain"
+              alt="Couple Image 1"
+            />
+          </div>
+          <div
+            class="w-full flex-shrink-0 flex items-center justify-center h-full"
+          >
+            <img
+              src="img/couple6.jpg"
+              class="max-h-full max-w-full object-contain"
+              alt="Couple Image 1"
+            />
+          </div>
+        </div>
+
+        <!-- Carousel Navigation -->
+        <button
+          id="prev"
+          class="absolute left-2 top-1/2 -translate-y-1/2 bg-white bg-opacity-70 rounded-full p-2 shadow hover:bg-opacity-100 transition"
+        ></button>
+        <button
+          id="next"
+          class="absolute right-2 top-1/2 -translate-y-1/2 bg-white bg-opacity-70 rounded-full p-2 shadow hover:bg-opacity-100 transition"
+        ></button>
+      </div>
+      <!-- Quick nav links -->
+      <div class="flex flex-wrap justify-center gap-4 mb-10">
+        <a
+          href="gallery.html"
+          class="bg-white rounded-xl shadow-md px-6 py-3 hover:scale-105 transition transform text-pink-700 font-medium"
+          >Gallery</a
+        >
+        <a
+          href="timeline.html"
+          class="bg-white rounded-xl shadow-md px-6 py-3 hover:scale-105 transition transform text-pink-700 font-medium"
+          >Timeline</a
+        >
+        <a
+          href="videos.html"
+          class="bg-white rounded-xl shadow-md px-6 py-3 hover:scale-105 transition transform text-pink-700 font-medium"
+          >Videos</a
+        >
+        <a
+          href="story.html"
+          class="bg-white rounded-xl shadow-md px-6 py-3 hover:scale-105 transition transform text-pink-700 font-medium"
+          >Our Story</a
+        >
+        <a
+          href="moments.html"
+          class="bg-white rounded-xl shadow-md px-6 py-3 hover:scale-105 transition transform text-pink-700 font-medium"
+          >Special Moments</a
+        >
+      </div>
+
+      <!-- Nav Section -->
+      <section
+        id="nav-section"
+        class="opacity-0 translate-y-3 pointer-events-none transition-all duration-300"
+      >
+        <!-- Section heading -->
+        <div
+          class="flex flex-col sm:flex-row justify-between items-start sm:items-baseline mb-6 gap-2"
+        >
+          <div
+            class="text-gray-600 uppercase tracking-wide font-semibold text-sm"
+          >
+            Choose where to wander first
+          </div>
+          <div class="text-gray-500 text-xs mt-1 sm:mt-0">
+            Everything lives right here — just scroll and explore.
+          </div>
+        </div>
+
+        <!-- Grid of cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <!-- Card 1: Gallery -->
+          <article
+            class="bg-white bg-opacity-90 border border-white border-opacity-90 rounded-xl p-4 shadow-md flex flex-col gap-2 relative overflow-hidden cursor-pointer hover:scale-[1.02] hover:shadow-lg hover:bg-gradient-to-br hover:from-white hover:to-pink-50 transition-all duration-200"
+            data-target="#gallery"
+          >
+            <div class="flex justify-between items-center">
+              <div class="flex items-center gap-2">
+                <div
+                  class="w-8 h-8 flex items-center justify-center rounded-lg bg-pink-100 text-lg"
+                >
+                  📸
+                </div>
+                <div>
+                  <div class="text-xs uppercase tracking-wide text-gray-500">
+                    01 • Gallery
+                  </div>
+                  <div class="font-semibold text-sm text-gray-800">
+                    Little snapshots of us
+                  </div>
+                </div>
+              </div>
+              <span
+                class="text-xs px-2 py-1 rounded-full bg-pink-100 border border-pink-200 text-gray-600"
+                >9 moments</span
+              >
+            </div>
+            <div class="text-xs text-gray-600">
+              A soft grid of our favorite photos — tap to open them full screen.
+            </div>
+            <div class="flex justify-between text-[10px] text-gray-500 mt-2">
+              <span>Zoom into freckles, smiles & sunsets.</span>
+              <span class="text-sm">↗</span>
+            </div>
+          </article>
+
+          <!-- Card 2: Timeline -->
+          <article
+            class="bg-white bg-opacity-90 border border-white border-opacity-90 rounded-xl p-4 shadow-md flex flex-col gap-2 relative overflow-hidden cursor-pointer hover:scale-[1.02] hover:shadow-lg hover:bg-gradient-to-br hover:from-white hover:to-pink-50 transition-all duration-200"
+            data-target="#timeline"
+          >
+            <div class="flex justify-between items-center">
+              <div class="flex items-center gap-2">
+                <div
+                  class="w-8 h-8 flex items-center justify-center rounded-lg bg-pink-100 text-lg"
+                >
+                  🕰️
+                </div>
+                <div>
+                  <div class="text-xs uppercase tracking-wide text-gray-500">
+                    02 • Timeline
+                  </div>
+                  <div class="font-semibold text-sm text-gray-800">
+                    Our tiny forever in order
+                  </div>
+                </div>
+              </div>
+              <span
+                class="text-xs px-2 py-1 rounded-full bg-pink-100 border border-pink-200 text-gray-600"
+                >8 milestones</span
+              >
+            </div>
+            <div class="text-xs text-gray-600">
+              From “hi” to “how is home with you?” — the path we’ve made
+              together.
+            </div>
+            <div class="flex justify-between text-[10px] text-gray-500 mt-2">
+              <span>Scroll to relive every soft step.</span>
+              <span class="text-sm">↗</span>
+            </div>
+          </article>
+
+          <!-- Card 3: Videos -->
+          <article
+            class="bg-white bg-opacity-90 border border-white border-opacity-90 rounded-xl p-4 shadow-md flex flex-col gap-2 relative overflow-hidden cursor-pointer hover:scale-[1.02] hover:shadow-lg hover:bg-gradient-to-br hover:from-white hover:to-pink-50 transition-all duration-200"
+            data-target="#videos"
+          >
+            <div class="flex justify-between items-center">
+              <div class="flex items-center gap-2">
+                <div
+                  class="w-8 h-8 flex items-center justify-center rounded-lg bg-pink-100 text-lg"
+                >
+                  🎬
+                </div>
+                <div>
+                  <div class="text-xs uppercase tracking-wide text-gray-500">
+                    03 • Videos
+                  </div>
+                  <div class="font-semibold text-sm text-gray-800">
+                    Our laughter in motion
+                  </div>
+                </div>
+              </div>
+              <span
+                class="text-xs px-2 py-1 rounded-full bg-pink-100 border border-pink-200 text-gray-600"
+                >6 clips</span
+              >
+            </div>
+            <div class="text-xs text-gray-600">
+              Little videos, big feelings. Press play on our memories.
+            </div>
+            <div class="flex justify-between text-[10px] text-gray-500 mt-2">
+              <span>Volume up. Heart open.</span>
+              <span class="text-sm">↗</span>
+            </div>
+          </article>
+
+          <!-- Card 4: Story -->
+          <article
+            class="bg-white bg-opacity-90 border border-white border-opacity-90 rounded-xl p-4 shadow-md flex flex-col gap-2 relative overflow-hidden cursor-pointer hover:scale-[1.02] hover:shadow-lg hover:bg-gradient-to-br hover:from-white hover:to-pink-50 transition-all duration-200"
+            data-target="#story"
+          >
+            <div class="flex justify-between items-center">
+              <div class="flex items-center gap-2">
+                <div
+                  class="w-8 h-8 flex items-center justify-center rounded-lg bg-pink-100 text-lg"
+                >
+                  💌
+                </div>
+                <div>
+                  <div class="text-xs uppercase tracking-wide text-gray-500">
+                    04 • Our story
+                  </div>
+                  <div class="font-semibold text-sm text-gray-800">
+                    The words behind the pictures
+                  </div>
+                </div>
+              </div>
+              <span
+                class="text-xs px-2 py-1 rounded-full bg-pink-100 border border-pink-200 text-gray-600"
+                >3 chapters</span
+              >
+            </div>
+            <div class="text-xs text-gray-600">
+              Read how two people, one random day, turned into a little forever.
+            </div>
+            <div class="flex justify-between text-[10px] text-gray-500 mt-2">
+              <span>Written for your eyes only.</span>
+              <span class="text-sm">↗</span>
+            </div>
+          </article>
+
+          <!-- Card 5: Moments -->
+          <article
+            class="bg-white bg-opacity-90 border border-white border-opacity-90 rounded-xl p-4 shadow-md flex flex-col gap-2 relative overflow-hidden cursor-pointer hover:scale-[1.02] hover:shadow-lg hover:bg-gradient-to-br hover:from-white hover:to-pink-50 transition-all duration-200"
+            data-target="#moments"
+          >
+            <div class="flex justify-between items-center">
+              <div class="flex items-center gap-2">
+                <div
+                  class="w-8 h-8 flex items-center justify-center rounded-lg bg-pink-100 text-lg"
+                >
+                  ✨
+                </div>
+                <div>
+                  <div class="text-xs uppercase tracking-wide text-gray-500">
+                    05 • Special moments
+                  </div>
+                  <div class="font-semibold text-sm text-gray-800">
+                    “Remember when…?”
+                  </div>
+                </div>
+              </div>
+              <span
+                class="text-xs px-2 py-1 rounded-full bg-pink-100 border border-pink-200 text-gray-600"
+                >So many</span
+              >
+            </div>
+            <div class="text-xs text-gray-600">
+              Tiny, random, perfect — the memories that still make us smile.
+            </div>
+            <div class="flex justify-between text-[10px] text-gray-500 mt-2">
+              <span>Because small things are the big things.</span>
+              <span class="text-sm">↗</span>
+            </div>
+          </article>
+
+          <!-- Card 6: For later -->
+          <article
+            class="bg-white bg-opacity-90 border border-white border-opacity-90 rounded-xl p-4 shadow-md flex flex-col gap-2 relative overflow-hidden cursor-pointer hover:scale-[1.02] hover:shadow-lg hover:bg-gradient-to-br hover:from-white hover:to-pink-50 transition-all duration-200"
+            data-target="#top"
+          >
+            <div class="flex justify-between items-center">
+              <div class="flex items-center gap-2">
+                <div
+                  class="w-8 h-8 flex items-center justify-center rounded-lg bg-pink-100 text-lg"
+                >
+                  🌙
+                </div>
+                <div>
+                  <div class="text-xs uppercase tracking-wide text-gray-500">
+                    06 • For later
+                  </div>
+                  <div class="font-semibold text-sm text-gray-800">
+                    Add more as we grow
+                  </div>
+                </div>
+              </div>
+              <span
+                class="text-xs px-2 py-1 rounded-full bg-pink-100 border border-pink-200 text-gray-600"
+                >Endless</span
+              >
+            </div>
+            <div class="text-xs text-gray-600">
+              This lane expands whenever we create new moments worth saving.
+            </div>
+            <div class="flex justify-between text-[10px] text-gray-500 mt-2">
+              <span>We’re just getting started.</span>
+              <span class="text-sm">∞</span>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+    <footer class="bg-pink-100 text-pink-700 text-center py-6 mt-20">
+  <p class="text-lg font-semibold">Made with ❤️ for us</p>
+  <p class="text-sm opacity-70">Every memory here is ours to keep forever.</p>
+
+  <div class="mt-4 flex justify-center gap-6 text-pink-600">
+    <a href="gallery.html">Gallery</a>
+    <a href="timeline.html">Timeline</a>
+    <a href="videos.html">Videos</a>
+    <a href="story.html">Story</a>
+    <a href="moments.html">Moments</a>
+  </div>
+
+  <p class="mt-4 text-xs opacity-50">
+    © 2025 Our Memory Lane
+  </p>
+</footer>
+
+    <script>
+      // Scroll to target
+      function scrollToTarget(targetSelector) {
+        const el = document.querySelector(targetSelector);
+        if (!el) return;
+        const rect = el.getBoundingClientRect();
+        const absoluteY = window.scrollY + rect.top - 24;
+        window.scrollTo({ top: absoluteY, behavior: "smooth" });
+      }
+
+      document.querySelectorAll("[data-target]").forEach((el) => {
+        el.addEventListener("click", () => {
+          const target = el.getAttribute("data-target");
+          scrollToTarget(target);
+        });
+      });
+
+      // Reveal nav section
+      window.addEventListener("load", () => {
+        const nav = document.getElementById("nav-section");
+        setTimeout(() => {
+          nav.classList.remove(
+            "opacity-0",
+            "translate-y-3",
+            "pointer-events-none"
+          );
+          nav.classList.add(
+            "opacity-100",
+            "translate-y-0",
+            "pointer-events-auto"
+          );
+        }, 300);
+      });
+
+      // Simple Carousel Logic
+      const carousel = document.getElementById("carousel");
+      const images = carousel.children;
+      let index = 0;
+
+      document.getElementById("next").addEventListener("click", () => {
+        index = (index + 1) % images.length;
+        carousel.style.transform = `translateX(-${index * 100}%)`;
+      });
+
+      document.getElementById("prev").addEventListener("click", () => {
+        index = (index - 1 + images.length) % images.length;
+        carousel.style.transform = `translateX(-${index * 100}%)`;
+      });
+
+      // Optional: Auto slide every 5 seconds
+      setInterval(() => {
+        index = (index + 1) % images.length;
+        carousel.style.transform = `translateX(-${index * 100}%)`;
+      }, 5000);
+
+      const menuBtn = document.getElementById("menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      menuBtn.addEventListener("click", () => {
+        const isOpen = mobileMenu.classList.contains("translate-y-0");
+
+        if (isOpen) {
+          // CLOSE MENU
+          mobileMenu.classList.remove(
+            "translate-y-0",
+            "opacity-100",
+            "pointer-events-auto"
+          );
+          mobileMenu.classList.add(
+            "translate-y-[-100%]",
+            "opacity-0",
+            "pointer-events-none"
+          );
+        } else {
+          // OPEN MENU
+          mobileMenu.classList.remove(
+            "translate-y-[-100%]",
+            "opacity-0",
+            "pointer-events-none"
+          );
+          mobileMenu.classList.add(
+            "translate-y-0",
+            "opacity-100",
+            "pointer-events-auto"
+          );
+        }
+      });
+    </script>
+  </body>
+</html>

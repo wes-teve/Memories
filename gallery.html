@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Gallery</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body
+    class="bg-gradient-to-br from-pink-100 via-pink-50 to-green-100 min-h-screen text-gray-900"
+  >
+
+<!-- ================= NAVBAR ================= -->
+<header class="fixed top-0 left-0 w-full bg-white/70 backdrop-blur-md shadow-md z-50">
+  <nav class="max-w-5xl mx-auto px-4 py-4 flex justify-between items-center">
+    <!-- Logo -->
+    <!-- Logo -->
+<h1 class="text-2xl font-bold text-pink-600">
+  <a href="home.html" class="hover">Our Memories</a>
+</h1>
+
+
+    <!-- Hamburger -->
+    <button id="menu-btn" class="block md:hidden focus:outline-none">
+      <svg class="w-7 h-7 text-pink-600" fill="none" stroke="currentColor" stroke-width="2"
+        viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round"
+          d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+
+    <!-- Desktop Links -->
+    <div class="hidden md:flex gap-8 text-pink-700 font-medium">
+      <a href="gallery.html">Gallery</a>
+      <a href="timeline.html">Timeline</a>
+      <a href="videos.html">Videos</a>
+      <a href="story.html">Story</a>
+      <a href="moments.html">Moments</a>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu"
+    class="absolute left-0 w-full bg-white shadow-md flex flex-col items-center gap-6 py-6 text-pink-700 font-medium
+      transform -translate-y-full opacity-0 pointer-events-none transition-all duration-300 ease-in-out">
+    <a href="gallery.html">Gallery</a>
+    <a href="timeline.html">Timeline</a>
+    <a href="videos.html">Videos</a>
+    <a href="story.html">Story</a>
+    <a href="moments.html">Moments</a>
+  </div>
+</header>
+
+<!-- ================= PAGE TITLE ================= -->
+<h1 class="text-3xl font-bold italic text-center mt-10 mb-8 pt-20">Gallery</h1>
+
+<!-- ================= GALLERY GRID ================= -->
+<section id="gallery" class="max-w-5xl mx-auto px-4">
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+    
+    <!-- Gallery Item -->
+    <div class="relative overflow-hidden rounded-xl group">
+      <img src="https://images.pexels.com/photos/1004014/pexels-photo-1004014.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Coffee date" class="w-full h-full object-cover">
+      <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-4 text-white">
+        <div class="font-semibold text-sm">First coffee date</div>
+        <div class="text-xs">We didn’t want it to end.</div>
+      </div>
+    </div>
+
+    <div class="relative overflow-hidden rounded-xl group">
+      <img src="https://images.pexels.com/photos/556669/pexels-photo-556669.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Sunset" class="w-full h-full object-cover">
+      <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-4 text-white">
+        <div class="font-semibold text-sm">Our sunset</div>
+        <div class="text-xs">The sky tried to match us.</div>
+      </div>
+    </div>
+
+    <div class="relative overflow-hidden rounded-xl group">
+      <img src="https://images.pexels.com/photos/761854/pexels-photo-761854.jpeg?auto=compress&cs=tinysrgb&w=800" alt="City lights" class="w-full h-full object-cover">
+      <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-4 text-white">
+        <div class="font-semibold text-sm">Night walk</div>
+        <div class="text-xs">Just us and the lights.</div>
+      </div>
+    </div>
+
+    <div class="relative overflow-hidden rounded-xl group">
+      <img src="https://images.pexels.com/photos/1448136/pexels-photo-1448136.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Park" class="w-full h-full object-cover">
+      <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-4 text-white">
+        <div class="font-semibold text-sm">Park day</div>
+        <div class="text-xs">Sun, grass, you, enough.</div>
+      </div>
+    </div>
+
+    <div class="relative overflow-hidden rounded-xl group">
+      <img src="https://images.pexels.com/photos/3775612/pexels-photo-3775612.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Home" class="w-full h-full object-cover">
+      <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-4 text-white">
+        <div class="font-semibold text-sm">Home</div>
+        <div class="text-xs">Wherever we are together.</div>
+      </div>
+    </div>
+
+    <div class="relative overflow-hidden rounded-xl group">
+      <img src="https://images.pexels.com/photos/3184287/pexels-photo-3184287.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Couch" class="w-full h-full object-cover">
+      <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-4 text-white">
+        <div class="font-semibold text-sm">Couch days</div>
+        <div class="text-xs">Sweats, snacks, softness.</div>
+      </div>
+    </div>
+
+    <div class="relative overflow-hidden rounded-xl group">
+      <img src="https://images.pexels.com/photos/935944/pexels-photo-935944.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Rainy day" class="w-full h-full object-cover">
+      <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-4 text-white">
+        <div class="font-semibold text-sm">Rainy afternoon</div>
+        <div class="text-xs">We stayed in, of course.</div>
+      </div>
+    </div>
+
+    <div class="relative overflow-hidden rounded-xl group">
+      <img src="https://images.pexels.com/photos/2179983/pexels-photo-2179983.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Trip" class="w-full h-full object-cover">
+      <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-4 text-white">
+        <div class="font-semibold text-sm">Our little getaway</div>
+        <div class="text-xs">New places, same us.</div>
+      </div>
+    </div>
+
+    <div class="relative overflow-hidden rounded-xl group">
+      <img src="https://images.pexels.com/photos/1834399/pexels-photo-1834399.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Random moment" class="w-full h-full object-cover">
+      <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-4 text-white">
+        <div class="font-semibold text-sm">Ordinary magic</div>
+        <div class="text-xs">Nothing special, except you.</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Back to Top Button -->
+  <div class="text-center mt-8">
+    <button class="px-4 py-2 bg-pink-100 text-pink-700 rounded-lg hover:bg-pink-200 transition" onclick="window.scrollTo({top:0, behavior:'smooth'})">
+      ⬆ Back to the top
+    </button>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-pink-100 text-pink-700 text-center py-6 mt-12">
+  <p class="text-lg font-semibold">Made with ❤️ for us</p>
+  <p class="text-sm opacity-70">Every memory here is ours to keep forever.</p>
+
+  <div class="mt-4 flex justify-center gap-6 text-pink-600">
+    <a href="gallery.html">Gallery</a>
+    <a href="timeline.html">Timeline</a>
+    <a href="videos.html">Videos</a>
+    <a href="story.html">Story</a>
+    <a href="moments.html">Moments</a>
+  </div>
+
+  <p class="mt-4 text-xs opacity-50">© 2025 Our Memory Lane</p>
+</footer>
+
+<!-- ================= MOBILE MENU SCRIPT ================= -->
+<script>
+const btn = document.getElementById("menu-btn");
+const menu = document.getElementById("mobile-menu");
+
+btn.addEventListener("click", () => {
+  const open = menu.classList.contains("opacity-100");
+
+  if (open) {
+    menu.classList.remove("opacity-100", "translate-y-0");
+    menu.classList.add("opacity-0", "-translate-y-full", "pointer-events-none");
+  } else {
+    menu.classList.add("opacity-100", "translate-y-0");
+    menu.classList.remove("opacity-0", "-translate-y-full", "pointer-events-none");
+  }
+});
+</script>
+
+</body>
+</html>

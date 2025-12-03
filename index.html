@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memory Lane — Unlock Our Story</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="unlock-body">
+    <section class="hero">
+      <div>
+        <h1 class="hero-main-title">
+          A little universe where
+          <span class="hero-highlight">every memory is a love letter.</span>
+        </h1>
+        <p class="hero-tagline">
+          Welcome to our private memory lane — a cozy place for saved photos,
+          tiny moments, and all the in-between magic we never want to forget.
+        </p>
+        <div class="hero-mini-list">
+          <div class="hero-chip">
+            <span class="icon">📸</span>Gallery of our favorite photos
+          </div>
+          <div class="hero-chip">
+            <span class="icon">🕰️</span>Timeline of tiny milestones
+          </div>
+          <div class="hero-chip">
+            <span class="icon">🎬</span>Videos & little clips
+          </div>
+          <div class="hero-chip">
+            <span class="icon">💌</span>Our story in words
+          </div>
+        </div>
+        <p class="hero-note">
+          To keep it just <strong>ours</strong>, there’s a tiny lock. Type the
+          word we always say — the one that means “no matter what”. ✨
+        </p>
+      </div>
+
+      <div class="hero-card" id="hero-card">
+        <div class="lock-pill">
+          <div class="lock-pill-icon">🔒</div>
+          <span class="label">Private memory lane</span>
+        </div>
+
+        <div class="unlock-title">Unlock our story</div>
+        <div class="unlock-sub">
+          Type the secret word to reveal our gallery, timeline, and all the
+          places where our memories live.
+        </div>
+
+        <form class="unlock-form" id="unlock-form">
+          <div class="input-shell">
+            <input
+              id="unlock-input"
+              type="password"
+              placeholder="Hint: how long is this love for?"
+              autocomplete="off"
+            />
+            <span class="input-hint">♥︎</span>
+          </div>
+          <button type="submit" class="btn-primary">
+            <span class="icon">✨</span>
+            Unlock
+          </button>
+        </form>
+
+        <div id="unlock-message" class="unlock-message"></div>
+
+        <div class="unlock-footer">
+          <div class="unlock-footer-pill">
+            <span class="icon">💡</span>
+            We say it after “I love you…”
+          </div>
+          <div>Try all lowercase. We’re soft like that. 🫶</div>
+        </div>
+      </div>
+      
+    </section>
+    
+    <script>
+      const unlockForm = document.getElementById("unlock-form");
+      const unlockInput = document.getElementById("unlock-input");
+      const unlockMessage = document.getElementById("unlock-message");
+      const heroCard = document.getElementById("hero-card");
+
+      unlockForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+
+        const value = (unlockInput.value || "").trim().toLowerCase();
+
+        if (value === "forever") {
+          unlockMessage.textContent = "";
+          unlockMessage.classList.remove("show");
+          heroCard.classList.add("unlocked");
+          heroCard.classList.remove("shake");
+
+          setTimeout(() => {
+            window.location.href = "home.html";
+          }, 300);
+        } else {
+          unlockMessage.textContent =
+            "Almost… try the word we always say after “I love you”. 💕";
+          unlockMessage.classList.add("show");
+
+          heroCard.classList.remove("shake");
+          void heroCard.offsetWidth; // reset animation
+          heroCard.classList.add("shake");
+        }
+      });
+    </script>
+  </body>
+</html>

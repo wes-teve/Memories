@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Story</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-pink-50 pt-28">
+
+<!-- NAVBAR -->
+<header class="fixed top-0 left-0 w-full bg-white/70 backdrop-blur-md shadow-md z-50">
+  <nav class="max-w-5xl mx-auto px-4 py-4 flex justify-between items-center">
+
+    <!-- Logo -->
+<h1 class="text-2xl font-bold text-pink-600">
+  <a href="home.html" class="hover">Our Memories</a>
+</h1>
+
+
+    <!-- Hamburger -->
+    <button id="menu-btn" class="block md:hidden focus:outline-none">
+      <svg class="w-7 h-7 text-pink-600" fill="none" stroke="currentColor" stroke-width="2"
+        viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round"
+          d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+
+    <!-- Desktop Links -->
+    <div class="hidden md:flex gap-8 text-pink-700 font-medium">
+      <a href="gallery.html">Gallery</a>
+      <a href="timeline.html">Timeline</a>
+      <a href="videos.html">Videos</a>
+      <a href="story.html" class="text-pink-600 font-bold">Story</a>
+      <a href="moments.html">Moments</a>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu"
+    class="absolute left-0 w-full bg-white shadow-md flex flex-col items-center gap-6 py-6 text-pink-700 font-medium
+      transform -translate-y-full opacity-0 pointer-events-none transition-all duration-300 ease-in-out">
+    <a href="gallery.html">Gallery</a>
+    <a href="timeline.html">Timeline</a>
+    <a href="videos.html">Videos</a>
+    <a href="story.html">Story</a>
+    <a href="moments.html">Moments</a>
+  </div>
+</header>
+
+<!-- PAGE TITLE -->
+<h1 class="text-center text-4xl font-extrabold text-pink-700 italic mb-10">
+  Our Story
+</h1>
+
+<!-- STORY SECTION -->
+<section class="max-w-5xl mx-auto px-4">
+
+  <!-- Hero -->
+  <div class="rounded-2xl overflow-hidden shadow-lg bg-white mb-10">
+    <img
+      src="https://images.pexels.com/photos/3693892/pexels-photo-3693892.jpeg?auto=compress&cs=tinysrgb&w=800"
+      class="w-full h-80 object-cover"
+      alt="Couple photo"
+    />
+    <div class="p-6 text-center italic text-pink-700 font-medium">
+      “Somewhere between all of our random conversations and shared snacks,
+      you quietly became my favorite part of every day.”
+    </div>
+  </div>
+
+  <!-- Chapters -->
+  <div class="space-y-12">
+
+    <!-- Chapter 1 -->
+    <article class="bg-white p-8 rounded-2xl shadow">
+      <h2 class="text-2xl font-bold text-pink-600 mb-1">
+        Chapter I — The beginning we didn’t see coming
+      </h2>
+      <p class="text-sm text-gray-500 mb-4">
+        Two people. One unexpected crossing of paths.
+      </p>
+      <p class="leading-relaxed text-gray-700">
+        It started casually — a message here, a joke there, the kind of
+        small talk that usually disappears after a few days. Except this
+        time, it didn’t. There was something about the way you replied,
+        how you noticed little things, and how our conversations didn’t
+        run out of road. We kept choosing to show up. Again and again.
+      </p>
+    </article>
+
+    <!-- Chapter 2 -->
+    <article class="bg-white p-8 rounded-2xl shadow">
+      <h2 class="text-2xl font-bold text-pink-600 mb-1">
+        Chapter II — The part where it stopped being an accident
+      </h2>
+      <p class="text-sm text-gray-500 mb-4">
+        Soft routines & loud laughter.
+      </p>
+      <p class="leading-relaxed text-gray-700">
+        We built a language out of half-finished sentences, shared memes,
+        and looks that said everything. Coffee shops turned into favorite
+        corners. Walks turned into tiny adventures. Our calendars filled
+        up with little “us” moments that somehow mattered more than any
+        big plan ever could.
+      </p>
+    </article>
+
+    <!-- Chapter 3 -->
+    <article class="bg-white p-8 rounded-2xl shadow">
+      <h2 class="text-2xl font-bold text-pink-600 mb-1">
+        Chapter III — The quiet promise underneath it all
+      </h2>
+      <p class="text-sm text-gray-500 mb-4">
+        Not a fairy tale — something better.
+      </p>
+      <p class="leading-relaxed text-gray-700">
+        Somewhere along the way, it stopped feeling like we were just
+        “dating” and started feeling like we were building something
+        worth protecting. Not perfect, not always easy — but real, soft,
+        honest. The kind of love that says: “we’ll figure it out, as long
+        as it’s you and me.”
+      </p>
+    </article>
+
+  </div>
+
+  <!-- Back to Top -->
+  <div class="text-center mt-12">
+    <button onclick="window.scrollTo({top:0,behavior:'smooth'})"
+      class="px-6 py-3 bg-pink-200 text-pink-700 rounded-xl hover:bg-pink-300 transition">
+      ⬆ Back to the top
+    </button>
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-pink-100 text-pink-700 text-center py-6 mt-20">
+  <p class="text-lg font-semibold">Made with ❤️ for us</p>
+  <p class="text-sm opacity-70">Every memory here is ours to keep forever.</p>
+
+  <div class="mt-4 flex justify-center gap-6 text-pink-600">
+    <a href="gallery.html">Gallery</a>
+    <a href="timeline.html">Timeline</a>
+    <a href="videos.html">Videos</a>
+    <a href="story.html">Story</a>
+    <a href="moments.html">Moments</a>
+  </div>
+
+  <p class="mt-4 text-xs opacity-50">© 2025 Our Memory Lane</p>
+</footer>
+
+<script>
+const btn = document.getElementById("menu-btn");
+const menu = document.getElementById("mobile-menu");
+
+btn.addEventListener("click", () => {
+  const open = menu.classList.contains("opacity-100");
+
+  if (open) {
+    menu.classList.remove("opacity-100", "translate-y-0");
+    menu.classList.add("opacity-0", "-translate-y-full", "pointer-events-none");
+  } else {
+    menu.classList.add("opacity-100", "translate-y-0");
+    menu.classList.remove("opacity-0", "-translate-y-full", "pointer-events-none");
+  }
+});
+</script>
+
+</body>
+</html>
